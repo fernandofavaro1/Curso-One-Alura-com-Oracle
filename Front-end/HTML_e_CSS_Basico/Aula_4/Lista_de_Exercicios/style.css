@@ -1,0 +1,14 @@
+body{
+    background-color: greenyellow;
+    color: forestgreen;
+    text-align: center;
+    h2{
+        color: maroon;
+    }
+    ol{
+        color: maroon;
+    }
+    a{
+        color: seagreen;
+    }
+}
