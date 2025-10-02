@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: black;
+}
+
+.titulo-blog{
+    color: blueviolet;
+    margin: 1%;
+    border: 7px solid blueviolet;
+    padding: 1%;
+    text-align: center;
+}
+
+.texto-destaque{
+    color: white;
+    margin: 1%;
+    border: 5px solid white;
+    padding: 1%;
+    text-align: center;
+}
+
+.urgente{
+    color: red;
+    margin: 1.5%;
+    border: 3px solid red;
+    padding: 0.5%;
+    text-align: center;
+}
